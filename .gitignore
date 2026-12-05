@@ -5,9 +5,12 @@ __pycache__/
 
 # Virtual Environment
 .venv/
+venv/
 
 # Environment Variables
 .env
+.env.*
+!.env.example
 
 # VS Code
 .vscode/
@@ -22,6 +25,12 @@ __pycache__/
 .coverage
 htmlcov/
 
-# Logs
+# Logs & Stores
 *.log
+*.db
+backend/models_store/
 
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/

@@ -11,6 +11,9 @@ from app.models.portfolio import Portfolio
 from app.models.transaction import Transaction
 from app.models.instrument import Instrument
 from app.models.historical_price import HistoricalPrice
+from app.models.oauth_token import OAuthToken
+from app.models.watchlist import Watchlist, WatchlistItem
+from app.market_data.models.candle import MarketCandle
 
 config = context.config
 
